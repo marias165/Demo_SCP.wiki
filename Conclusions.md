@@ -1,0 +1,15 @@
+## Conclusions 
+
+The conclusions drawn from Marian's TFG highlight the findings and implications of a sensitivity analysis conducted on the Finite Element Method (FEM) modeling of device deployment. The study focused on identifying the influence of various features on the accuracy and reliability of the modeling approach. The conclusions can be summarized as follows:
+
+1. **Geometry Shape**: The author suggests that the geometry shape itself does not significantly affect the results of the simulation. Different geometries yielded similar simulation states, indicating that the modeling approach is robust and can accommodate the high morphological heterogeneity of the Left Atrial Appendage (LAA) structure.
+
+2. **Material Selection**: The Holzapfel model, which closely mimics the biomechanics of real myocardial tissue, was found to be unsuitable as a starting point for the modeling approach due to its non-linearity and a high number of parameters (10 in total). As an alternative, the Saint-Venant-Kirchoff material was deemed more appropriate for the initial stages of modeling. However, further experiments are recommended to fine-tune the parameters of the Saint-Venant-Kirchoff material.
+
+3. **Mesh Characteristics**: The analysis revealed that a mesh resolution of 3 elements per layer is sufficient to achieve reliable results. Additionally, it was observed that a thinner mesh led to larger deformations, with a maximum displacement difference of 0.6 mm. Therefore, the wall thickness of the mesh should be considered in future modeling approaches. Homogeneous mesh resolution, where the same level of detail is maintained throughout the mesh, was found to produce better results than having areas with varying levels of refinement.
+
+4. **Boundary Conditions**: While some aspects of boundary conditions were studied, further research is required to determine the conditions that yield a well-posed problem and realistic interaction. However, based on the experiments conducted, the boundary conditions established for the Left Atrial Appendage (LAA) were found to be more favorable than those for the Left Atrium (LA). Therefore, for the sake of simplification and a well-defined modeling approach, it is recommended to use the LAA geometry as a starting point rather than the LA.
+
+5. **Future Developments**: The project lays the foundation for future advancements in modeling realistic device deployment in patient-specific anatomies, taking into account the interaction between the device and the LAA. This approach could provide clinicians with a wider range of procedural outcomes for preoperative planning, ultimately offering improved options for individualized patient care.
+
+Marian's TFG has contributed valuable insights into the FEM modeling of device deployment, shedding light on the significance of various factors and providing recommendations for further research and development in this field.
