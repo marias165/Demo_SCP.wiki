@@ -1,5 +1,3 @@
-# Discussion
-
 The objective of this cutting-edge project was to revolutionize the deployment of left atrial appendage (LAA) occluders using advanced in-silico simulations in patient-specific anatomies, taking into account the dynamic deformability of the LAA. This groundbreaking research aimed to push the boundaries of medical technology and enhance the accuracy of LAA closure procedures. Let's delve into the exciting findings and the future potential of this study.
 
 To achieve such groundbreaking results, state-of-the-art high-performance computing (HPC) was harnessed to accelerate the simulation process. Over 80 complex and time-consuming simulations were performed, leveraging the power of parallel computing. The intricate process of mesh generation, crucial for accurate simulations, was accomplished in an impressive 4 to 5 hours, employing cutting-edge algorithms. A mesh convergence study confirmed the reliability of the results obtained with a minimum of 3 elements per layer.
