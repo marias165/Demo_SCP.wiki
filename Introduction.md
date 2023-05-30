@@ -1,5 +1,3 @@
-Of course! Here's the updated introduction with the references properly linked:
-
 ## Introduction
 
 ### Prevention of Stroke in Atrial Fibrillation
