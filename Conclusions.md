@@ -1,5 +1,3 @@
-## Conclusions 
-
 The conclusions drawn from Marian's TFG highlight the findings and implications of a sensitivity analysis conducted on the Finite Element Method (FEM) modeling of device deployment. The study focused on identifying the influence of various features on the accuracy and reliability of the modeling approach. The conclusions can be summarized as follows:
 
 1. **Geometry Shape**: The author suggests that the geometry shape itself does not significantly affect the results of the simulation. Different geometries yielded similar simulation states, indicating that the modeling approach is robust and can accommodate the high morphological heterogeneity of the Left Atrial Appendage (LAA) structure.
